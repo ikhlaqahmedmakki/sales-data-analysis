@@ -1,0 +1,9 @@
+data/raw/
+data/processed/
+db/
+reports/
+__pycache__/
+.venv/
+gh.zip
+gh_extracted/
+token.txt
